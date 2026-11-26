@@ -99,8 +99,8 @@ Direct the design team and keep a consistent visual identity across community an
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0f0f0f&title_color=0078d4&icon_color=0078d4)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true&bg_color=0f0f0f&title_color=0078d4)
+![Stats](https://github-readme-stats.vercel.app/api?username=harshdubey-wq&show_icons=true&theme=dark&hide_border=true&bg_color=0f0f0f&title_color=0078d4&icon_color=0078d4)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshdubey-wq&layout=compact&theme=dark&hide_border=true&bg_color=0f0f0f&title_color=0078d4)
 
 </div>
 
